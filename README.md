@@ -1,0 +1,1 @@
+# Especificações - Espalhadeiras do Bem
