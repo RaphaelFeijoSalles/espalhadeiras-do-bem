@@ -131,3 +131,15 @@ espalhadeiras-do-bem/
 ---
 
 *Espalhadeiras do Bem — especificações técnicas · versão documental alinhada às Sprints 1–4*
+
+---
+## ✍️ Autoria e Arquitetura
+
+O modelo de dados, o diagrama de arquitetura e todas as especificações técnicas (Spec-Driven Development) detalhadas neste repositório foram desenhados e estruturados por:
+
+**Raphael Feijó Salles**
+*Tech Lead & Full-Stack Software Engineer*
+* [LinkedIn](https://linkedin.com/in/raphaelfeijosalles)
+* [GitHub](https://github.com/RaphaelFeijoSalles)
+
+*Desenvolvido em Londrina, Paraná — 2026.*
